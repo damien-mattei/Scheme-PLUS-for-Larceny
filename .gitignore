@@ -1,0 +1,6 @@
+*.slfasl
+.larceny
+.libraries-compiled
+tests/.out/
+examples/output_files_directory/
+examples/benchmarks/.bench/

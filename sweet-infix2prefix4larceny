@@ -1,0 +1,6 @@
+#!/bin/sh
+# The parser of Scheme+ for Larceny (SRFI 110) :
+#   sweet-infix2prefix4larceny [--verbose] program+.scm > program.sps
+# LARCENY : the Larceny to use (by default the one of make , written in .larceny)
+D=$(cd "$(dirname "$0")" && pwd)
+exec "$D/tools/run-program.sh" "$D/sweet-infix2prefix4larceny.sps" "$@"
